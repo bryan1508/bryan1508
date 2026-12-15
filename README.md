@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-NTHU student , trying things
+NTHU student , trying new things
 
 <!--
 **bryan1508/bryan1508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
